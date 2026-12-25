@@ -17,10 +17,14 @@ or clone the repo to get it as well just not in zip form <3
 
 
 
-<hr>  
+<hr>      
 
 
-[gif](gif.gif)
+
+
+
+
+[gif](android.gif)
 
 
 
