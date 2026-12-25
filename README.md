@@ -12,13 +12,8 @@ or clone the repo to get it as well just not in zip form <3
 
 <hr>  
 
-;,       ,;   
    ';.---.;'      
   /  o   o  \      
- |___________|      
-[_|         |_]      
-  |_________|      
-    |_| |_|         
 
 
 
