@@ -24,7 +24,7 @@ or clone the repo to get it as well just not in zip form <3
 
 
 
-[gif](android.gif)
+![gif](android.gif)
 
 
 
