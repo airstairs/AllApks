@@ -12,17 +12,20 @@ or clone the repo to get it as well just not in zip form <3
 
 <hr>  
 
-;,       ,;
-   ';.---.;'
-  /  o   o  \
- |___________|
-[_|         |_]
-  |_________|
-    |_| |_|  
+;,       ,;   
+   ';.---.;'      
+  /  o   o  \      
+ |___________|      
+[_|         |_]      
+  |_________|      
+    |_| |_|         
+
 
 
 <hr>  
 
-<img src="gif.gif" style="width: 300px;>  
+
+[gif](gif.gif)
+
 
 
